@@ -1,0 +1,6 @@
+{
+ "psnr_masked_region_input_vs_healthy": 16.889678955078125,
+ "psnr_masked_region_restored_vs_healthy": 24.676668167114258,
+ "n_test": 150,
+ "note": "synthetic disease on held-out healthy leaves"
+}

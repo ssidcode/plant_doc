@@ -1,0 +1,9 @@
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+opencv-python-headless>=4.8
+numpy>=1.26
+pillow>=10.0
+streamlit>=1.46
+# optional: learned leaf detector for field photos (scripts/train_yolo_leaf.py)
+# ultralytics>=8.2

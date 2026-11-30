@@ -1,0 +1,7 @@
+{
+ "cluttered_leaf_incl_lesion": 0.8277373610575569,
+ "cluttered_lesion": 0.474602407308938,
+ "clean_leaf_incl_lesion": 0.9180910553732492,
+ "clean_lesion": 0.47382739753912345,
+ "note": "IoU measured against colour-rule pseudo-labels, not human annotations"
+}

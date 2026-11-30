@@ -1,0 +1,21 @@
+{
+ "plantvillage_clean": {
+  "top1": 0.9475890985324947,
+  "healthy_vs_diseased": 0.9853249475890985,
+  "crop": 0.9685534591194969,
+  "n": 477
+ },
+ "plantvillage_cluttered": {
+  "top1": 0.8322851153039832,
+  "healthy_vs_diseased": 0.9517819706498952,
+  "crop": 0.8888888888888888,
+  "n": 477
+ },
+ "plantdoc_field_test": {
+  "top1": 0.576271186440678,
+  "healthy_vs_diseased": 0.9322033898305084,
+  "crop": 0.7330508474576272,
+  "n": 236
+ },
+ "powdery_mildew_field_recall": 0.8333333333333334
+}
